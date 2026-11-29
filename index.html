@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campusly | Student Academic Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>✦ Campusly</h2>
+  <p class="menu-title">WORKSPACE</p>
+  <nav>
+    <a href="#overview">▦ Overview</a>
+    <a href="#academics">▤ Academics</a>
+    <a href="#attendance">◷ Attendance</a>
+    <a href="#timetable">▦ Timetable</a>
+    <a href="#assignments">☷ Assignments</a>
+    <a href="#resources">▣ Learning Resources</a>
+    <a href="#career">✧ Career & Skills</a>
+    <a href="#announcements">♧ Announcements</a>
+  </nav>
+  <button id="themeBtn">☾ Change Theme</button>
+</div>
+
+<main>
+  <header>
+    <div>
+      <h1>Good Evening, Vidhya! ✨</h1>
+      <p>Your academic journey starts here.</p>
+    </div>
+    <div class="profile">VS</div>
+  </header>
+
+  <section class="hero" id="overview">
+    <div>
+      <span>YOUR LEARNING SPACE</span>
+      <h2>Learn Better.<br>Achieve More.</h2>
+      <p>Manage your academics and discover your potential.</p>
+      <button onclick="showSection('academics')">Explore Academics →</button>
+    </div>
+  </section>
+
+  <h2>Academic Overview</h2>
+  <div class="cards">
+    <div class="card">
+      <span>Attendance</span>
+      <h2>86.4%</h2>
+      <p>Overall attendance</p>
+    </div>
+    <div class="card">
+      <span>Average Score</span>
+      <h2>82/100</h2>
+      <p>Academic performance</p>
+    </div>
+    <div class="card">
+      <span>Assignments</span>
+      <h2>8/10</h2>
+      <p>Completed assignments</p>
+    </div>
+    <div class="card">
+      <span>Learning Hours</span>
+      <h2>24 Hrs</h2>
+      <p>Study progress</p>
+    </div>
+  </div>
+
+  <section class="panel" id="academics">
+    <h2>Academic Performance</h2>
+    <canvas id="performanceChart"></canvas>
+  </section>
+
+  <section class="panel" id="attendance">
+    <h2>Attendance Management</h2>
+    <p>Mathematics – 86%</p>
+    <p>Python Programming – 93%</p>
+    <p>Digital Fundamentals – 79%</p>
+  </section>
+
+  <section class="panel" id="timetable">
+    <h2>Class Timetable</h2>
+    <table>
+      <tr><th>Time</th><th>Subject</th><th>Room</th></tr>
+      <tr><td>09:00 AM</td><td>Mathematics</td><td>A204</td></tr>
+      <tr><td>11:00 AM</td><td>Python Programming</td><td>Lab 03</td></tr>
+      <tr><td>02:00 PM</td><td>Digital Fundamentals</td><td>B102</td></tr>
+    </table>
+  </section>
+
+  <section class="panel" id="assignments">
+    <h2>Assignments</h2>
+    <label><input type="checkbox"> Python Lab Exercise</label><br>
+    <label><input type="checkbox"> Mathematics Problem Set</label><br>
+    <label><input type="checkbox"> Digital Fundamentals Notes</label>
+  </section>
+
+  <section class="panel" id="resources">
+    <h2>Learning Resources</h2>
+    <p>📚 Study Notes</p>
+    <p>📄 Previous Question Papers</p>
+    <p>💻 Programming Practice</p>
+    <p>🎥 Video Tutorials</p>
+    <p>🧪 Lab Manuals</p>
+  </section>
+
+  <section class="panel" id="career">
+    <h2>Career & Skills</h2>
+    <p>Technical Certifications</p>
+    <p>Internship Opportunities</p>
+    <p>Hackathons and Projects</p>
+    <p>Placement Preparation</p>
+  </section>
+
+  <section class="panel" id="announcements">
+    <h2>Campus Announcements</h2>
+    <p>✦ Technical Symposium Registration</p>
+    <p>✦ Internal Assessment Updates</p>
+    <p>✦ Library Announcements</p>
+  </section>
+
+  <footer>© 2026 Campusly | Student Academic Dashboard</footer>
+</main>
+
+<button class="ai-button" onclick="openAI()">✳ Ask Campus AI</button>
+
+<div class="chat-box" id="chatBox">
+  <div class="chat-header">
+    <h3>✳ Campus AI Assistant</h3>
+    <button onclick="closeAI()">×</button>
+  </div>
+  <div id="chatMessages">
+    <p class="bot">Hello! I'm Campus AI. Ask me anything about your studies!</p>
+  </div>
+  <form id="chatForm">
+    <input id="userMessage" placeholder="Ask your academic question..." required>
+    <button type="submit">➤</button>
+  </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
